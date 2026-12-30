@@ -34,4 +34,4 @@ Most scripts need less than one minute. The allocation runs (`e2_rrap.py`) need 
 - DC power supply: https://doi.org/10.1007/s41872-025-00377-8.
 
 ## License
-To be chosen by the authors before publication.
+MIT License, see LICENSE.
