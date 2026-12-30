@@ -1,0 +1,11 @@
+{
+ "thm1_ctmc": {
+  "comparisons": 11265,
+  "violations": 0
+ },
+ "thm2": {
+  "comparisons": 4500,
+  "violations": 0,
+  "max_rel_gap_at_w_eq_lambda": 1.1102230246251565e-15
+ }
+}

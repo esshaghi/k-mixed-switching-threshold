@@ -1,0 +1,18 @@
+{
+ "chain": {
+  "comparisons": 2196,
+  "violations": 0,
+  "best_K": {
+   "2": 1380,
+   "1": 120
+  }
+ },
+ "paths": {
+  "comparisons": 43844,
+  "violations": 0
+ },
+ "thm2b": {
+  "comparisons": 6000,
+  "violations": 0
+ }
+}

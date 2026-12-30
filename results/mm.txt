@@ -1,0 +1,10 @@
+P1 0.8 pred 1.929e-05 | p=0 actual 3.977e-05 ratio 2.06 | mixed opt 2.335e-05 regret 1.70 | gain 1.210
+P1 0.85 pred 1.726e-05 | p=0 actual 3.400e-05 ratio 1.97 | mixed opt 2.335e-05 regret 1.46 | gain 1.353
+P1 0.9 pred 1.585e-05 | p=0 actual 2.790e-05 ratio 1.76 | mixed opt 2.316e-05 regret 1.20 | gain 1.462
+P1 0.95 pred 1.142e-05 | p=0 actual 5.624e-05 ratio 4.93 | mixed opt 1.345e-05 regret 4.18 | gain 1.178
+P1 0.99 pred 4.838e-06 | p=0 actual 4.838e-06 ratio 1.00 | mixed opt 4.838e-06 regret 1.00 | gain 1.000
+P2 0.8 pred 7.317e-05 | p=0 actual 2.076e-04 ratio 2.84 | mixed opt 9.711e-05 regret 2.14 | gain 1.327
+P2 0.85 pred 6.243e-05 | p=0 actual 2.619e-04 ratio 4.19 | mixed opt 8.818e-05 regret 2.97 | gain 1.412
+P2 0.9 pred 5.215e-05 | p=0 actual 1.739e-04 ratio 3.33 | mixed opt 7.480e-05 regret 2.32 | gain 1.434
+P2 0.95 pred 4.110e-05 | p=0 actual 5.535e-05 ratio 1.35 | mixed opt 4.224e-05 regret 1.31 | gain 1.028
+P2 0.99 pred 1.594e-05 | p=0 actual 1.594e-05 ratio 1.00 | mixed opt 1.594e-05 regret 1.00 | gain 1.000

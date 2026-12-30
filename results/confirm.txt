@@ -1,0 +1,21 @@
+P1 {'rho': 0.8, 'p': 0} rel diff 1.6e-14 
+P1 {'rho': 0.8, 'p': 1} rel diff -1.1e-14 
+P1 {'rho': 0.85, 'p': 0} rel diff 7.3e-14 
+P1 {'rho': 0.85, 'p': 1} rel diff 0.0e+00 
+P1 {'rho': 0.9, 'p': 0} rel diff 4.9e-15 
+P1 {'rho': 0.9, 'p': 1} rel diff -2.1e-15 
+P1 {'rho': 0.95, 'p': 0} rel diff -5.4e-14 
+P1 {'rho': 0.95, 'p': 1} rel diff 4.0e-15 
+P1 {'rho': 0.99, 'p': 0} rel diff 1.1e-14 
+P1 {'rho': 0.99, 'p': 1} rel diff -5.8e-15 
+P2 {'rho': 0.8, 'p': 0} rel diff 5.4e-14 
+P2 {'rho': 0.8, 'p': 1} rel diff -4.4e-15 
+P2 {'rho': 0.85, 'p': 0} rel diff -7.8e-14 
+P2 {'rho': 0.85, 'p': 1} rel diff 2.2e-15 
+P2 {'rho': 0.9, 'p': 0} rel diff -2.4e-13 
+P2 {'rho': 0.9, 'p': 1} rel diff -7.8e-14 
+P2 {'rho': 0.95, 'p': 0} rel diff 8.4e-14 
+P2 {'rho': 0.95, 'p': 1} rel diff 1.1e-14 
+P2 {'rho': 0.99, 'p': 0} rel diff -4.8e-14 
+P2 {'rho': 0.99, 'p': 1} rel diff -4.8e-14 
+P2 {'rho': 0.95, 'p': 1.0, 'sigma': 0.3, 'delta': 0.05} rel diff 0.0e+00 

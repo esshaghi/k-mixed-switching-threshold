@@ -1,0 +1,8 @@
+N=7 m=8 lam=.003 rho=.97 t=50 published 0.999986 | Algorithm 4 0.999985 (a=3) | with extra attempt 0.999986 (a=2)
+N=7 m=8 lam=.003 rho=.97 t=100 published 0.998582 | Algorithm 4 0.998565 (a=2) | with extra attempt 0.998582 (a=2)
+N=7 m=8 lam=.003 rho=.97 t=200 published 0.946138 | Algorithm 4 0.943779 (a=1) | with extra attempt 0.946138 (a=1)
+N=7 m=8 lam=.003 rho=.97 t=300 published 0.717156 | Algorithm 4 0.718088 (a=1) | with extra attempt 0.717156 (a=1)
+N=7 m=8 lam=.003 rho=.97 t=400 published 0.444505 | Algorithm 4 0.444505 (a=0) | with extra attempt 0.444505 (a=0)
+N=7 m=8 lam=.003 rho=.97 t=500 published 0.227970 | Algorithm 4 0.227970 (a=0) | with extra attempt 0.227970 (a=0)
+N=10 m=8 a=1 lam=.005 rho=.91 t=100 published 0.874051 0.844443 0.874051
+N=10 m=8 rho=.95 published 0.892160 0.882749 0.892160

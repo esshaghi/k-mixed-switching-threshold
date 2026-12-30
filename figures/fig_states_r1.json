@@ -1,0 +1,205 @@
+{
+ "style": "visio",
+ "font": "Times New Roman",
+ "size": 10,
+ "nodes": [
+  {
+   "id": "t1",
+   "label": "(a) <i>K</i> = 1",
+   "x": 0,
+   "y": 0,
+   "w": 110,
+   "h": 24,
+   "shape": "text"
+  },
+  {
+   "id": "a1",
+   "label": "2, 1",
+   "x": 0,
+   "y": 66,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "b1",
+   "label": "2, 0",
+   "x": 262,
+   "y": 0,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "c1",
+   "label": "1, 1",
+   "x": 262,
+   "y": 134,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "d1",
+   "label": "1, 0",
+   "x": 464,
+   "y": 44,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "F1",
+   "label": "F",
+   "x": 624,
+   "y": 90,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse",
+   "double": true
+  },
+  {
+   "id": "t2",
+   "label": "(b) <i>K</i> = 2",
+   "x": 0,
+   "y": 194,
+   "w": 110,
+   "h": 24,
+   "shape": "text"
+  },
+  {
+   "id": "a2",
+   "label": "2, 1",
+   "x": 0,
+   "y": 260,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "b2",
+   "label": "2, 0",
+   "x": 262,
+   "y": 194,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "c2",
+   "label": "1, 1",
+   "x": 262,
+   "y": 328,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "d2",
+   "label": "1, 0",
+   "x": 464,
+   "y": 238,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse"
+  },
+  {
+   "id": "F2",
+   "label": "F",
+   "x": 624,
+   "y": 284,
+   "w": 50,
+   "h": 50,
+   "shape": "ellipse",
+   "double": true
+  },
+  {
+   "id": "lab",
+   "label": "2<i>&lambda;</i>(1 &minus; <i>&rho;</i>)<i>p</i>",
+   "x": 62,
+   "y": 334,
+   "w": 90,
+   "h": 22,
+   "shape": "text"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a1",
+   "to": "b1",
+   "label": "<i>w</i>",
+   "straight": true
+  },
+  {
+   "from": "a1",
+   "to": "c1",
+   "label": "2<i>&lambda;</i>",
+   "straight": true
+  },
+  {
+   "from": "b1",
+   "to": "d1",
+   "label": "2<i>&lambda;</i>",
+   "straight": true
+  },
+  {
+   "from": "c1",
+   "to": "d1",
+   "label": "<i>&lambda;</i><i>&rho;</i><i>c</i> + <i>w</i>",
+   "straight": true
+  },
+  {
+   "from": "d1",
+   "to": "F1",
+   "label": "<i>&lambda;</i>",
+   "straight": true
+  },
+  {
+   "from": "c1",
+   "to": "F1",
+   "label": "<i>&lambda;</i>(1 &minus; <i>&rho;</i><i>c</i>)",
+   "straight": true
+  },
+  {
+   "from": "a2",
+   "to": "b2",
+   "label": "2<i>&lambda;</i><i>&rho;</i> + <i>w</i>",
+   "straight": true
+  },
+  {
+   "from": "a2",
+   "to": "d2",
+   "label": "2<i>&lambda;</i>(1 &minus; <i>&rho;</i>)(1 &minus; <i>p</i>)",
+   "straight": true
+  },
+  {
+   "from": "a2",
+   "to": "c2",
+   "straight": true
+  },
+  {
+   "from": "b2",
+   "to": "d2",
+   "label": "2<i>&lambda;</i>",
+   "straight": true
+  },
+  {
+   "from": "c2",
+   "to": "d2",
+   "label": "<i>&lambda;</i><i>&rho;</i><i>c</i> + <i>w</i>",
+   "straight": true
+  },
+  {
+   "from": "d2",
+   "to": "F2",
+   "label": "<i>&lambda;</i>",
+   "straight": true
+  },
+  {
+   "from": "c2",
+   "to": "F2",
+   "label": "<i>&lambda;</i>(1 &minus; <i>&rho;</i><i>c</i>)",
+   "straight": true
+  }
+ ]
+}
