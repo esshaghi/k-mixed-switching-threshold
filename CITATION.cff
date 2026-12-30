@@ -1,19 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite it as below."
+message: "If you use this software, please cite it as below."
 type: software
 title: "Choosing the switching threshold in K-mixed redundancy: code and results"
-version: 1.0.0
+version: "1.0.1"
+date-released: "2026-12-30"
 license: MIT
 authors:
-  - given-names: Arash
-    family-names: Esshaghi
+  - family-names: "Esshaghi"
+    given-names: "Arash"
     affiliation: "Payame Noor University, Tehran, Iran"
-  - given-names: Gholamreza
-    family-names: Shahabadi
+  - family-names: "Shahabadi"
+    given-names: "Gholamreza"
     affiliation: "National University of Skills (NUS), Tehran, Iran"
-  - given-names: Siavash
-    family-names: "Es'haghi"
+  - family-names: "Es'haghi"
+    given-names: "Siavash"
     affiliation: "Islamic Azad University, Tehran, Iran"
-  - given-names: Alireza
-    family-names: Moradi
+  - family-names: "Moradi"
+    given-names: "Alireza"
     affiliation: "Islamic Azad University, Semnan, Iran"
